@@ -1,0 +1,41 @@
+sale_id,title,genre,branch,price,copies_sold,rating
+1,The Silk Roads,History,Phoenix,22.74,1,3.0
+2,Salt and Smoke,Fiction,Portland,18.66,9,
+3,Paper Moons,Fiction,Phoenix,17.35,4,3.0
+4,Little Fox Learns,Children,Phoenix,13.79,2,4.0
+5,The Last Orchard,Fiction,Portland,18.68,1,4.0
+6,The Math of Nature,Science,Phoenix,26.29,9,3.0
+7,The Silk Roads,History,Portland,19.24,10,2.0
+8,Empires of Sand,History,Portland,24.57,2,5.0
+9,Deep Ocean,Science,Columbus,30.21,7,4.0
+10,Dino Dinner,Children,Portland,10.1,3,2.0
+11,The Last Orchard,Fiction,Phoenix,16.4,8,4.0
+12,Dino Dinner,Children,Phoenix,12.26,2,3.0
+13,The Moon Bakery,Children,Columbus,13.3,3,5.0
+14,The Quiet River,Fiction,Columbus,20.12,10,4.0
+15,Maps That Changed Us,History,Portland,24.96,8,3.0
+16,Maps That Changed Us,History,Phoenix,26.36,2,3.0
+17,Maps That Changed Us,History,Columbus,21.42,7,
+18,Paper Moons,Fiction,Columbus,16.84,10,
+19,Night Train,Fiction,Portland,20.15,3,2.0
+20,Zara and the Kite,Children,Portland,14.42,8,3.0
+21,Zara and the Kite,Children,Phoenix,11.85,3,5.0
+22,Maps That Changed Us,History,Portland,29.84,11,5.0
+23,Cosmos Close Up,Science,Portland,22.64,4,2.0
+24,Paper Moons,Fiction,Columbus,20.65,3,4.0
+25,Night Train,Fiction,Phoenix,17.35,6,5.0
+26,The Silk Roads,History,Phoenix,26.29,9,5.0
+27,Paper Moons,Fiction,Columbus,21.2,11,5.0
+28,Zara and the Kite,Children,Columbus,10.76,8,2.0
+29,Night Train,Fiction,Portland,14.54,4,5.0
+30,Salt and Smoke,Fiction,Phoenix,18.81,2,3.0
+31,Cosmos Close Up,Science,Portland,34.23,10,
+32,Deep Ocean,Science,Phoenix,22.23,5,4.0
+33,Maps That Changed Us,History,Columbus,19.47,8,5.0
+34,Dino Dinner,Children,Columbus,8.6,2,2.0
+35,Maps That Changed Us,History,Portland,27.95,3,5.0
+36,The Math of Nature,Science,Phoenix,22.2,9,3.0
+37,Empires of Sand,History,Columbus,26.35,5,5.0
+38,The Math of Nature,Science,Phoenix,31.58,9,5.0
+39,The Silk Roads,History,Columbus,25.36,4,4.0
+40,How Atoms Work,Science,Portland,27.76,6,2.0
